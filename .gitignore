@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# Claude Code local settings (machine-specific, not shared)
+.claude/
+
+# Raw source subdirectories — large files, re-downloadable, not tracked in git.
+# Keep this if your raw/ files are too large for git (PDFs, tarballs).
+raw/*/
+
+# Obsidian
+Untitled*.canvas

@@ -1,0 +1,16 @@
+{
+  "userIgnoreFilters": [
+    "raw/",
+    "outputs/",
+    "tools/",
+    "CLAUDE.md",
+    "README.md",
+    "download_arxiv_sources.sh",
+    "fetch_arxiv.sh",
+    "wiki/lint-report-",
+    "wiki/log.md",
+    "wiki/index.md",
+    "wiki/overview.md"
+  ],
+  "promptDelete": false
+}
